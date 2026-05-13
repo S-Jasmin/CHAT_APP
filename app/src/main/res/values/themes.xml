@@ -1,0 +1,218 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Alias for backward compatibility -->
+    <style name="Theme.CHAT_APP" parent="Theme.CHAT_APP_Teal" />
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CHAT_APP" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Common brand colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorError">@color/error</item>
+
+        <!-- Status bar and Navigation bar -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="chatTextPrimary">@color/white</item>
+        <item name="chatTextSecondary">#D5E4F2</item>
+        <item name="chatHintColor">#D5E4F2</item>
+        <item name="chatAccentColor">#00A8B5</item>
+        <item name="chatAvatarStroke">#00A8B5</item>
+        <item name="chatGradientStart">#08C6C8</item>
+        <item name="chatGradientMid">#1DBBD2</item>
+        <item name="chatGradientEnd">#FF7D7F</item>
+        <item name="chatToolbarStart">#08B4B9</item>
+        <item name="chatToolbarEnd">#1E86B4</item>
+        <item name="chatCardStart">#40FFFFFF</item>
+        <item name="chatCardEnd">#25FFF1E6</item>
+        <item name="chatCardStroke">#88FFFFFF</item>
+        <item name="chatInputStart">#55FFFFFF</item>
+        <item name="chatInputEnd">#35FFF7EF</item>
+        <item name="chatInputStroke">#99FFFFFF</item>
+        <item name="chatButtonStart">#0CA8B0</item>
+        <item name="chatButtonEnd">#FF9A3D</item>
+        <item name="chatBubbleSenderStart">#0FAFB7</item>
+        <item name="chatBubbleSenderEnd">#FF9A3D</item>
+        <item name="chatBubbleReceiverBg">#45FFFFFF</item>
+        <item name="chatBubbleReceiverStroke">#77FFFFFF</item>
+    </style>
+
+    <!-- Teal Theme (Default) -->
+    <style name="Theme.CHAT_APP_Teal" parent="Base.Theme.CHAT_APP">
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/on_surface_light</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_light</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+        <item name="chatAccentColor">#FF9A3D</item>
+        <item name="chatAvatarStroke">#FFB166</item>
+        <item name="chatTextPrimary">@color/white</item>
+        <item name="chatTextSecondary">#F5F8FF</item>
+        <item name="chatHintColor">#F5F8FF</item>
+        <item name="chatGradientStart">#08C6C8</item>
+        <item name="chatGradientMid">#1DBBD2</item>
+        <item name="chatGradientEnd">#FF7D7F</item>
+        <item name="chatToolbarStart">#08B4B9</item>
+        <item name="chatToolbarEnd">#1E86B4</item>
+        <item name="chatCardStart">#40FFFFFF</item>
+        <item name="chatCardEnd">#25FFF1E6</item>
+        <item name="chatCardStroke">#88FFFFFF</item>
+        <item name="chatInputStart">#55FFFFFF</item>
+        <item name="chatInputEnd">#35FFF7EF</item>
+        <item name="chatInputStroke">#99FFFFFF</item>
+        <item name="chatButtonStart">#0CA8B0</item>
+        <item name="chatButtonEnd">#FF9A3D</item>
+        <item name="chatBubbleSenderStart">#0FAFB7</item>
+        <item name="chatBubbleSenderEnd">#FF9A3D</item>
+        <item name="chatBubbleReceiverBg">#45FFFFFF</item>
+        <item name="chatBubbleReceiverStroke">#77FFFFFF</item>
+    </style>
+
+    <!-- Purple Theme -->
+    <!-- REMOVED: replaced by TeddyBear theme -->
+
+    <!-- Green Theme -->
+    <style name="Theme.CHAT_APP_Green" parent="Base.Theme.CHAT_APP">
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/on_surface_light</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_light</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+        <item name="chatAccentColor">#EAEF9D</item>
+        <item name="chatAvatarStroke">#EAEF9D</item>
+        <item name="chatTextPrimary">@color/white</item>
+        <item name="chatTextSecondary">#ECF2C5</item>
+        <item name="chatHintColor">#ECF2C5</item>
+        <item name="chatGradientStart">#336A29</item>
+        <item name="chatGradientMid">#6FA04C</item>
+        <item name="chatGradientEnd">#EAEF9D</item>
+        <item name="chatToolbarStart">#2F6128</item>
+        <item name="chatToolbarEnd">#6B9E4A</item>
+        <item name="chatCardStart">#3CFFFFFF</item>
+        <item name="chatCardEnd">#25EAEF9D</item>
+        <item name="chatCardStroke">#99EAEF9D</item>
+        <item name="chatInputStart">#46FFFFFF</item>
+        <item name="chatInputEnd">#35EAEF9D</item>
+        <item name="chatInputStroke">#88EAEF9D</item>
+        <item name="chatButtonStart">#336A29</item>
+        <item name="chatButtonEnd">#7CAB54</item>
+        <item name="chatBubbleSenderStart">#336A29</item>
+        <item name="chatBubbleSenderEnd">#6FA04C</item>
+        <item name="chatBubbleReceiverBg">#3EFFFFFF</item>
+        <item name="chatBubbleReceiverStroke">#80EAEF9D</item>
+    </style>
+
+    <!-- White Theme -->
+    <style name="Theme.CHAT_APP_White" parent="Base.Theme.CHAT_APP">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorOnSurfaceVariant">#757575</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:statusBarColor">#EEEEEE</item>
+    </style>
+
+    <!-- Black Theme (Static backup for themes.xml, but usually loaded from values-night) -->
+    <style name="Theme.CHAT_APP_Black" parent="Base.Theme.CHAT_APP">
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/on_surface_dark</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+
+    <!-- ===== Navy/Indigo Dark Theme (New Premium Theme) ===== -->
+    <style name="Theme.CHAT_APP_Navy" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/navy_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/navy_card</item>
+        <item name="colorOnPrimaryContainer">@color/navy_on_surface</item>
+        <item name="colorSecondary">@color/navy_accent_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/navy_surface</item>
+        <item name="colorOnSurface">@color/navy_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/navy_on_surface_variant</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:windowBackground">@drawable/gradient_bg</item>
+        <item name="android:statusBarColor">@color/navy_status_bar</item>
+        <item name="android:navigationBarColor">@color/navy_status_bar</item>
+        <item name="colorOutline">#44FFFFFF</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="chatAccentColor">@color/navy_accent</item>
+        <item name="chatAvatarStroke">@color/navy_accent</item>
+        <item name="chatTextPrimary">@color/white</item>
+        <item name="chatTextSecondary">#B8D7F0</item>
+        <item name="chatHintColor">#B8D7F0</item>
+        <item name="chatGradientStart">#061A53</item>
+        <item name="chatGradientMid">#0A2E6F</item>
+        <item name="chatGradientEnd">#1596A6</item>
+        <item name="chatToolbarStart">#0A4B7F</item>
+        <item name="chatToolbarEnd">#08306D</item>
+        <item name="chatCardStart">#33FFFFFF</item>
+        <item name="chatCardEnd">#1A9FE7FF</item>
+        <item name="chatCardStroke">#66B7F2FF</item>
+        <item name="chatInputStart">#2AE0F7FF</item>
+        <item name="chatInputEnd">#149CD9FF</item>
+        <item name="chatInputStroke">#77C9F6FF</item>
+        <item name="chatButtonStart">#1A73E8</item>
+        <item name="chatButtonEnd">#0AA69B</item>
+        <item name="chatBubbleSenderStart">#1A73E8</item>
+        <item name="chatBubbleSenderEnd">#17C3B2</item>
+        <item name="chatBubbleReceiverBg">#2AFFFFFF</item>
+        <item name="chatBubbleReceiverStroke">#33FFFFFF</item>
+    </style>
+
+    <style name="CircleImage" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- ===== TeddyBear Theme ===== -->
+    <style name="Theme.CHAT_APP_TeddyBear" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/teddy_accent</item>
+        <item name="colorOnPrimary">@color/teddy_cream</item>
+        <item name="colorPrimaryContainer">@color/teddy_card</item>
+        <item name="colorOnPrimaryContainer">@color/teddy_text_dark</item>
+        <item name="colorSecondary">@color/teddy_brown_light</item>
+        <item name="colorOnSecondary">@color/teddy_cream</item>
+        <item name="colorSurface">@color/teddy_surface</item>
+        <item name="colorOnSurface">@color/teddy_text_dark</item>
+        <item name="colorOnSurfaceVariant">@color/teddy_text_mid</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:windowBackground">@color/teddy_bg</item>
+        <item name="android:statusBarColor">@color/teddy_status_bar</item>
+        <item name="android:navigationBarColor">@color/teddy_bg</item>
+        <item name="colorOutline">@color/teddy_brown_light</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <!-- Chat custom attrs -->
+        <item name="chatAccentColor">@color/teddy_accent</item>
+        <item name="chatAvatarStroke">@color/teddy_brown_light</item>
+        <item name="chatTextPrimary">@color/teddy_cream</item>
+        <item name="chatTextSecondary">@color/teddy_cream</item>
+        <item name="chatHintColor">@color/teddy_cream</item>
+        <!-- Warm beige gradient background -->
+        <item name="chatGradientStart">@color/teddy_brown_dark</item>
+        <item name="chatGradientMid">@color/teddy_brown_mid</item>
+        <item name="chatGradientEnd">@color/teddy_brown_light</item>
+        <!-- Toolbar: warm brown -->
+        <item name="chatToolbarStart">@color/teddy_brown_dark</item>
+        <item name="chatToolbarEnd">@color/teddy_brown_mid</item>
+        <!-- Glass card: creamy translucent -->
+        <item name="chatCardStart">#55FFF8EE</item>
+        <item name="chatCardEnd">#40E8D5B0</item>
+        <item name="chatCardStroke">#88C49A6C</item>
+        <!-- Input: soft cream -->
+        <item name="chatInputStart">#66FFF8EE</item>
+        <item name="chatInputEnd">#44EFE0C4</item>
+        <item name="chatInputStroke">#99C49A6C</item>
+        <!-- Button: brown to caramel -->
+        <item name="chatButtonStart">@color/teddy_brown_dark</item>
+        <item name="chatButtonEnd">@color/teddy_accent_light</item>
+        <!-- Bubbles -->
+        <item name="chatBubbleSenderStart">@color/teddy_brown_mid</item>
+        <item name="chatBubbleSenderEnd">@color/teddy_accent_light</item>
+        <item name="chatBubbleReceiverBg">#55FFF8EE</item>
+        <item name="chatBubbleReceiverStroke">#88C49A6C</item>
+    </style>
+
+</resources>

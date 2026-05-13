@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background for the full screen -->
+    <attr name="chatBackground" format="reference|color" />
+    <!-- Card / row backgrounds -->
+    <attr name="chatCardBackground" format="reference|color" />
+    <!-- AppBar / Toolbar background -->
+    <attr name="chatToolbarBackground" format="reference|color" />
+    <!-- Message input bar background -->
+    <attr name="chatInputBackground" format="reference|color" />
+    <!-- Primary action button background -->
+    <attr name="chatButtonBackground" format="reference|color" />
+    <!-- Secondary / ghost button background -->
+    <attr name="chatButtonSecBackground" format="reference|color" />
+    <!-- Primary text on backgrounds -->
+    <attr name="chatTextPrimary" format="color" />
+    <!-- Secondary / subtitle text -->
+    <attr name="chatTextSecondary" format="color" />
+    <!-- Tertiary / timestamp / label text -->
+    <attr name="chatTextTertiary" format="color" />
+    <!-- Accent color for icons, chevrons, strokes -->
+    <attr name="chatAccentColor" format="color" />
+    <!-- Toolbar title text color -->
+    <attr name="chatTitleColor" format="color" />
+    <!-- Icon tint on toolbar -->
+    <attr name="chatIconTint" format="color" />
+    <!-- Avatar stroke color -->
+    <attr name="chatAvatarStroke" format="color" />
+    <!-- Input hint text color -->
+    <attr name="chatHintColor" format="color" />
+    <!-- Field box stroke color -->
+    <attr name="chatFieldStroke" format="color" />
+    <!-- Divider line color -->
+    <attr name="chatDivider" format="color" />
+
+    <!-- Global gradient stops -->
+    <attr name="chatGradientStart" format="color" />
+    <attr name="chatGradientMid" format="color" />
+    <attr name="chatGradientEnd" format="color" />
+
+    <!-- Toolbar gradient -->
+    <attr name="chatToolbarStart" format="color" />
+    <attr name="chatToolbarEnd" format="color" />
+
+    <!-- Glass card palette -->
+    <attr name="chatCardStart" format="color" />
+    <attr name="chatCardEnd" format="color" />
+    <attr name="chatCardStroke" format="color" />
+
+    <!-- Input background palette -->
+    <attr name="chatInputStart" format="color" />
+    <attr name="chatInputEnd" format="color" />
+    <attr name="chatInputStroke" format="color" />
+
+    <!-- Primary button gradient -->
+    <attr name="chatButtonStart" format="color" />
+    <attr name="chatButtonEnd" format="color" />
+
+    <!-- Message bubble palette -->
+    <attr name="chatBubbleSenderStart" format="color" />
+    <attr name="chatBubbleSenderEnd" format="color" />
+    <attr name="chatBubbleReceiverBg" format="color" />
+    <attr name="chatBubbleReceiverStroke" format="color" />
+</resources>

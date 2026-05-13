@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF1A1C1E</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Teal Palette -->
+    <color name="primary">#00A8B5</color>
+    <color name="primary_dark">#007C85</color>
+    <color name="primary_light">#E0F7F9</color>
+
+    <!-- Light Theme Surface Colors -->
+    <color name="background_light">#FBFCFD</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="on_surface_light">#1A1C1E</color>
+    <color name="on_surface_variant_light">#44474E</color>
+
+    <!-- Dark Theme Surface Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="on_surface_dark">#E2E2E6</color>
+    <color name="on_surface_variant_dark">#C4C6D0</color>
+
+    <color name="outline">#71777C</color>
+    <color name="error">#FF3B30</color>
+    <color name="success">#34C759</color>
+
+    <!-- Purple Theme Palette -->
+    <color name="primary_purple">#9C27B0</color>
+    <color name="primary_dark_purple">#7B1FA2</color>
+    <color name="primary_light_purple">#F3E5F5</color>
+
+    <!-- ===== TeddyBear Theme Palette ===== -->
+    <color name="teddy_bg">#F5ECD7</color>
+    <color name="teddy_surface">#EFE0C4</color>
+    <color name="teddy_card">#E8D5B0</color>
+    <color name="teddy_brown_dark">#5C3D1E</color>
+    <color name="teddy_brown_mid">#8B5E3C</color>
+    <color name="teddy_brown_light">#C49A6C</color>
+    <color name="teddy_cream">#FFF8EE</color>
+    <color name="teddy_accent">#A0522D</color>
+    <color name="teddy_accent_light">#D4956A</color>
+    <color name="teddy_text_dark">#3E2010</color>
+    <color name="teddy_text_mid">#6B3F1F</color>
+    <color name="teddy_status_bar">#4A2E12</color>
+
+    <!-- ===== Navy / Indigo Dark Theme Palette ===== -->
+    <color name="navy_start">#071C5A</color>
+    <color name="navy_mid">#0A2B72</color>
+    <color name="navy_end">#0E4F88</color>
+    <color name="navy_accent">#17C3B2</color>
+    <color name="navy_accent_dark">#0AA69B</color>
+    <color name="navy_accent_light">#74E4DC</color>
+    <color name="navy_surface">#123A72</color>
+    <color name="navy_card">#1C4E8A</color>
+    <color name="navy_on_surface">#F2FCFF</color>
+    <color name="navy_on_surface_variant">#B7D7F3</color>
+    <color name="navy_text_primary">#FFFFFF</color>
+    <color name="navy_text_secondary">#B8D7F0</color>
+    <color name="navy_status_bar">#051543</color>
+</resources>

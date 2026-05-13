@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Search in toolbar -->
+    <item
+        android:id="@+id/search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <!-- 3-dot menu items -->
+    <item
+        android:id="@+id/profile_menu"
+        android:title="Options"
+        android:icon="@android:drawable/ic_menu_more"
+        app:showAsAction="always">
+        <menu>
+            <item
+                android:id="@+id/changePhoto"
+                android:title="Change Profile Photo"/>
+            <item
+                android:id="@+id/rename"
+                android:title="Rename"/>
+            <item
+                android:id="@+id/theme_menu"
+                android:title="Change Theme"/>
+        </menu>
+    </item>
+
+    <!-- Logout button -->
+    <item
+        android:id="@+id/logout"
+        android:title="Logout"
+        android:icon="@drawable/logout_image"
+        app:showAsAction="always" />
+
+</menu>
