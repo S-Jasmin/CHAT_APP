@@ -104,12 +104,12 @@ The app ships with four themes selectable from the main menu:
 | Brown | Warm brown / caramel tones |
 
 ## Screenshots
-<img width="1080" height="2280" alt="Theme_4" src="https://github.com/user-attachments/assets/ec0eec69-e0ea-466b-b9b8-375fdc51c69b" />
-<img width="1080" height="2280" alt="Theme_2" src="https://github.com/user-attachments/assets/f14d3da8-377a-4dab-a14f-73657ebdf7cc" />
-<img width="1080" height="2280" alt="Theme_3" src="https://github.com/user-attachments/assets/3d58c21d-8902-433d-aeb7-d4f7c3630676" />
-<img width="1080" height="2280" alt="Theme_1" src="https://github.com/user-attachments/assets/f0227006-fbe2-47cc-a60c-439e41094812" />
-<img width="1080" height="2280" alt="SignIn" src="https://github.com/user-attachments/assets/791f18a3-113a-40be-abd8-f28e1070b550" />
-<img width="1080" height="2280" alt="Login" src="https://github.com/user-attachments/assets/ab2a8ad3-b424-43ef-b0d7-343667765558" />
+<img width="540" height="1140" alt="Theme_4" src="https://github.com/user-attachments/assets/ec0eec69-e0ea-466b-b9b8-375fdc51c69b" />
+<img width="540" height="1140" alt="Theme_2" src="https://github.com/user-attachments/assets/f14d3da8-377a-4dab-a14f-73657ebdf7cc" />
+<img width="540" height="1140" alt="Theme_3" src="https://github.com/user-attachments/assets/3d58c21d-8902-433d-aeb7-d4f7c3630676" />
+<img width="540" height="1140" alt="Theme_1" src="https://github.com/user-attachments/assets/f0227006-fbe2-47cc-a60c-439e41094812" />
+<img width="540" height="1140" alt="SignIn" src="https://github.com/user-attachments/assets/791f18a3-113a-40be-abd8-f28e1070b550" />
+<img width="540" height="1140" alt="Login" src="https://github.com/user-attachments/assets/ab2a8ad3-b424-43ef-b0d7-343667765558" />
 
 
 
