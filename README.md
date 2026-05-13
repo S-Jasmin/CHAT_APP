@@ -104,8 +104,8 @@ The app ships with four themes selectable from the main menu:
 | Brown | Warm brown / caramel tones |
 
 ## Screenshots
+<img width="1080" height="2280" alt="SignIn" src="https://github.com/user-attachments/assets/143d2b67-ca69-4686-bbd1-ea87a5dc9ea8" />
 
-> Add screenshots here
 
 ## License
 
